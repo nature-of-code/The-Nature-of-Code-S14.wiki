@@ -1,13 +1,13 @@
-##  Forces
+###  Forces
 * [Robert Hodgin's Eyeo 2012 work](http://roberthodgin.com/eyeo-2012/)
 * https://vimeo.com/135858[Robert Hodgin's Magnetosphere 1]
 * [Emily Webster ‘The Abscissa Cycle’ NOC 2012](http://emilywebster.com/abscissa/)
 * [Mud Tub by Tom Gerhardt NOC 2009](http://tomgerhardt.com/mudtub/)
 
-## Oscillation
+### Oscillation
 * https://vimeo.com/47124314[Mimi Yin and Guang Zhu 'Beluga']
 
-## Particle Systems
+### Particle Systems
 * [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4)
 * ["Particle Systems—A Technique for Modeling a Class of Fuzzy Objects." William T. Reeves](http://dl.acm.org/citation.cfm?id=357320)
 * [TRON Fireworks, Josh Nimoy + GMunk](http://work.gmunk.com/TRON-Fireworks)
@@ -15,22 +15,22 @@
 * [Particle Dreams by Karl Sims](http://www.karlsims.com/particle-dreams.html)
 * https://vimeo.com/11482851[Scrollables by Filippo Vanucci NOC 2010]
 
-## Physics Libraries
+### Physics Libraries
 * [Blah blah blobby Marcela Godoy Eunyoung Kang NOC 2012](http://www.ameliechucky.cl/blah-blah-blobby)
 * https://vimeo.com/9090403[Jellies by Cedric Kieffer and Ricardo Sanchez]
 * [Up by Ji Hyun Lee](http://itp.nyu.edu/~jhl589/myblog/portfolio/up/)
 * https://vimeo.com/37383446[NeoGeo Marina Zurkow Daniel Shiffman]
 
-## Steering (Autonomous Agents, Complexity)
+### Steering (Autonomous Agents, Complexity)
 * [Creatures by Paul May NOC 2012](http://www.paulmay.org/blog/nature-of-code-creatures/)
 * [Nightlifter for XBox by Nick Santaniello NOC 2012](http://nicksantan.com/blog/2012/05/xbox_foray/)
 * [Belly Full of Eels by Molly Schwartz NOC 2010](http://www.phlea.tv/molly_blogolly/?p=462)
 
-## Fractals, CA, L-Systems, other Rule-Based Systems
+### Fractals, CA, L-Systems, other Rule-Based Systems
 * [Skittish Tree by Martin Bravo NOC 2011](http://www.bravomartin.cl/installations/skittish-tree/)
 * [Anything by Nervous System (Jessica Rosenkrantz and Jesse Louis-Rosenberg)](http://n-e-r-v-o-u-s.com/)
 
-## Genetic Algorithms
+### Genetic Algorithms
 * [Ann Chen & Danne Woo - Galapagos Evolutionary Type Design NOC 2012](http://www.typegalapagos.com/)
 * [BoxCar2D](http://boxcar2d.com/)
 * [Evolved Virtual Creatures](http://www.karlsims.com/evolved-virtual-creatures.html)
