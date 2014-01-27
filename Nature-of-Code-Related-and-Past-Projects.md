@@ -1,11 +1,11 @@
 ###  Forces
 * [Robert Hodgin's Eyeo 2012 work](http://roberthodgin.com/eyeo-2012/)
-* https://vimeo.com/135858[Robert Hodgin's Magnetosphere 1]
+* [Robert Hodgin's Magnetosphere 1](https://vimeo.com/135858)
 * [Emily Webster ‘The Abscissa Cycle’ NOC 2012](http://emilywebster.com/abscissa/)
 * [Mud Tub by Tom Gerhardt NOC 2009](http://tomgerhardt.com/mudtub/)
 
 ### Oscillation
-* https://vimeo.com/47124314[Mimi Yin and Guang Zhu 'Beluga']
+* [Mimi Yin and Guang Zhu 'Beluga'](https://vimeo.com/47124314)
 
 ### Particle Systems
 * [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4)
