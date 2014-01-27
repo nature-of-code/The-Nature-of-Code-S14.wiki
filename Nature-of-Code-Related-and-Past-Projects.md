@@ -13,13 +13,13 @@
 * [TRON Fireworks, Josh Nimoy + GMunk](http://work.gmunk.com/TRON-Fireworks)
 * [Patterns in Pixel Movement Mark Breneman (NOC 2012](http://www.markbreneman.com/blog1/2012/05/10/nature-of-code-final-patterns-in-pixel-movement/)
 * [Particle Dreams by Karl Sims](http://www.karlsims.com/particle-dreams.html)
-* https://vimeo.com/11482851[Scrollables by Filippo Vanucci NOC 2010]
+* [Scrollables by Filippo Vanucci NOC 2010](https://vimeo.com/11482851)
 
 ### Physics Libraries
 * [Blah blah blobby Marcela Godoy Eunyoung Kang NOC 2012](http://www.ameliechucky.cl/blah-blah-blobby)
-* https://vimeo.com/9090403[Jellies by Cedric Kieffer and Ricardo Sanchez]
+* [Jellies by Cedric Kieffer and Ricardo Sanchez](https://vimeo.com/9090403)
 * [Up by Ji Hyun Lee](http://itp.nyu.edu/~jhl589/myblog/portfolio/up/)
-* https://vimeo.com/37383446[NeoGeo Marina Zurkow Daniel Shiffman]
+* [NeoGeo Marina Zurkow Daniel Shiffman](https://vimeo.com/37383446)
 
 ### Steering (Autonomous Agents, Complexity)
 * [Creatures by Paul May NOC 2012](http://www.paulmay.org/blog/nature-of-code-creatures/)
