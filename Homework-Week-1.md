@@ -12,7 +12,7 @@ You'll need to create a web page to document your homework.  It could be as simp
 
 To the extent possible, please post your link before 9am on Monday morning, Feb 3rd.  I will go through them and select ~5 assignments to look at in class.
 
-* [Name](http://link.com) - comments
+* [Name](http://link.com) - I didn't understand _______.  Could you please explain _______?  What does ____ blank mean?  How would I _________?
 * Allison
 * Daniel
 * Danqinq
@@ -29,3 +29,6 @@ To the extent possible, please post your link before 9am on Monday morning, Feb 
 * John
 * Azure
 * Ziv
+
+# Questions on randomness, perlin noise, vectors
+* I will start class by taking questions 
