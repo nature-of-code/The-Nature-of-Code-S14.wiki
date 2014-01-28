@@ -1,4 +1,4 @@
-# Homeworks
+### Homeworks
 * [Week 1](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Homework-Week-1)
 * [Week 2](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Homework-Week-2)
 * [Week 3](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Homework-Week-3)
@@ -7,5 +7,5 @@
 * [Midterm](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Midterm)
 * Final: TBA
 
-# Other
+### Other
 * [Related and Past Projects](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Nature-of-Code-Related-and-Past-Projects) 
