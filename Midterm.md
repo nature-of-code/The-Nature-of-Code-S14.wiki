@@ -37,3 +37,12 @@ Post a link to your project documentation below:
 * Azure
 * Ziv
 
+If you are still struggling for ideas, here are some links to midterm projects from previous years:
+* [Dollee's Mon Mon Monsters](http://itp.nyu.edu/~db2497/itp/?p=329)
+* [Mark's Plop Plop Fizz Fizz](http://www.markbreneman.com/blog/2012/03/06/plop-plop-fizz-fizz/)
+* [Natalie's Trees](http://itp.nyu.edu/~nbe206/blog/?p=673)
+* [Ben's Genetic Verlet Physics](http://blog.benturner.com/2012/03/07/nature-of-code-midterm-genetic-crossing-with-verlet-physics/)
+* [Peter's Name Swarm](http://stu.itp.nyu.edu/~pmd299/NOC/midterm/)
+* [Nick's Cosmic Crossfire](http://nicksantan.com/blog/2012/03/cosmic-crossfire/)
+* [Jannae's Collide](http://jann.ae/collide/)
+* [Mark's Waiting Game airport project](http://stu.itp.nyu.edu/~mk3981/blog/?p=1311)
