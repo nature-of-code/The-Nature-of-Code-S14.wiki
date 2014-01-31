@@ -19,7 +19,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Daniel
 * [Danqing](http://www.wangdanqing.com/?cat=12)
 * David
-* Dexter
+* [Dexter](sp2014itp.tumblr.com )
 * Dimelsa
 * Erin
 * Hellyn
