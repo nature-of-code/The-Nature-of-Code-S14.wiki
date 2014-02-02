@@ -28,7 +28,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Isi
 * Jaewoong
 * Karen
-* John
+* [John](http://www.j-namuchoi.com/?cat=14)
 * Azure
 * Ziv
 * [Pedro](http://onemorepixel.cc/posts/vectors)
