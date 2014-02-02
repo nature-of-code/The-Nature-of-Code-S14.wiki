@@ -16,7 +16,7 @@ Finally, please add questions related to your assignment next to your name as we
 
 * [Name](http://link.com) - I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______?
 * Allison
-* Daniel
+* [Daniel](http://www.danmelancon.com/itp/n-o-c/perlin-walkers-organic-growth/)
 * [Danqing](http://www.wangdanqing.com/?cat=12)
 * [David](http://davidptracy.com/NatureOfCode/01/)
 * [Dexter](http://sp2014itp.tumblr.com )
