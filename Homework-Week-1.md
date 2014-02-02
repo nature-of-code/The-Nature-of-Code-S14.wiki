@@ -8,7 +8,7 @@ Develop a Processing sketch (or program in the environment of your choosing) tha
 * Use the random walker as a template to simulate some real-world "natural" motion. Can you develop a set of rules for simulating that behavior?  Ideas: nervous fly, hopping bunny, slithering snake, etc.  Consider the challenge of using minimal visual design, i.e. black and whie primitive shapes.  Can you give your "being" a personality?  Can it express emotions -- happiness, sadness, fear?  
 * There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
 
-You'll need to create a web page to document your homework.  It could be as simple as the auto-generated page created by Processing's JavaScript mode.  It could also be a blog post or something custom you design.  Please add your link below.
+You'll need to create a web page to document your homework.  It could be as simple as the auto-generated page created by Processing's JavaScript mode.  It could also be a blog post or something custom you design.  Please add your link below.  (Also add a copy of your homework to dropbox.)
 
 To the extent possible, please post your link before 9am on Monday morning, Feb 3rd.  I will go through them and select ~5 assignments to look at in class.
 
