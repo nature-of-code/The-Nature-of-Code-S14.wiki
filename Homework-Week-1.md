@@ -31,6 +31,7 @@ Finally, please add questions related to your assignment next to your name as we
 * John
 * Azure
 * Ziv
+*[Pedro](http://onemorepixel.cc/posts/vectors)
 
 # Other Questions About Anything
 * I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______? 
