@@ -18,7 +18,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Allison
 * Daniel
 * [Danqing](http://www.wangdanqing.com/?cat=12)
-* David
+* [David](http://davidptracy.com/NatureOfCode/01/)
 * [Dexter](http://sp2014itp.tumblr.com )
 * Dimelsa
 * [Erin](http://stu.itp.nyu.edu/~eef206/blog/category/natureofcode/) - I didn't understand the difference between .add and add().  Can you explain how to add images to the "stage" in javascript?
