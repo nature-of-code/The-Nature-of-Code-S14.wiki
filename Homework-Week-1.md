@@ -26,7 +26,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Haylee
 * [ Ilwon](http://itp.nyu.edu/~iy312/kwangde7/?p=1015)
 * Isi
-* Jaewoong
+* [Jaewoong](http://jaewoong.info/itpblog/?p=203)
 * Karen
 * [John](http://www.j-namuchoi.com/?cat=14)
 * Azure
