@@ -15,7 +15,7 @@ To the extent possible, please post your link before 9am on Monday morning, Feb 
 Finally, please add questions related to your assignment next to your name as well as any other general/longer ones below?  I'll be using your questions to craft the material I present in class.
 
 * [Name](http://link.com) - I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______?
-* Allison
+* Allison: [a spiraling worm](http://www.allisonye.com/itp/?p=211) and [breathing blob](http://www.allisonye.com/itp/?p=209)
 * [Daniel](http://www.danmelancon.com/itp/n-o-c/perlin-walkers-organic-growth/)
 * [Danqing](http://www.wangdanqing.com/?cat=12)
 * [David](http://davidptracy.com/NatureOfCode/01/)
