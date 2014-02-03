@@ -24,7 +24,7 @@ Finally, please add questions related to your assignment next to your name as we
 * [Erin](http://stu.itp.nyu.edu/~eef206/blog/category/natureofcode/) - I didn't understand the difference between .add and add().  Can you explain how to add images to the "stage" in javascript?
 * [Hellyn] (http://www.hellyn.com/?page_id=295)
 * Haylee
-* Ilwon
+* [ Ilwon](http://itp.nyu.edu/~iy312/kwangde7/?p=1015)
 * Isi
 * Jaewoong
 * Karen
