@@ -27,7 +27,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Haylee
 * Ilwon
 * Isi
-* Jaewoong
+* Jaewoong [http://jaewoong.info/itpblog/?p=256](http://jaewoong.info/itpblog/?p=256)
 * Karen
 * John
 * Azure
@@ -35,3 +35,4 @@ Finally, please add questions related to your assignment next to your name as we
 
 # Other Questions About Anything
 * I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______? 
+* I was so happy to make many balls and make it behave in a kind of realistic way with PVectors, but when I wanted to implement the collision for the balls, I failed miserably. Is there any *understandable* explanation about circle collision?
