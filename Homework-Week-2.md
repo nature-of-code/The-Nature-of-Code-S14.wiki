@@ -20,7 +20,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Daniel
 * Danqing
 * David
-* Dexter
+* [Dexter] (http://sp2014itp.tumblr.com)
 * Dimelsa
 * [Erin] (http://bit.ly/1nnAwpa) hey [check it out, this breaks the link](http://stu.itp.nyu.edu/~eef206/blog/nature-of-code-week-2-playing-with-friction/) at least in Safari
 * [Hellyn] (http://hellyn.com/NOC/week2/web-export/index.html)
