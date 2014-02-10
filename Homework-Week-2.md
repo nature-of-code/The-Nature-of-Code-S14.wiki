@@ -17,7 +17,7 @@ Finally, please add questions related to your assignment next to your name as we
 
 * [Name](http://link.com) - I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______?
 * Allison
-* Daniel
+* [Daniel](https://github.com/dmelancon/NOC-week2)
 * Danqing
 * David [git](https://github.com/davidptracy/NoC02) [p5js](http://davidptracy.com/NatureOfCode/02/) something didn't translate between processing and p5 vector math with the collision detection
 * [Dexter] (http://sp2014itp.tumblr.com) the forces assignment make sense and the videos help, I might understand it better by next week. Is it possible to see independent sketches of: location, velocity, acceleration, and attractor? 
