@@ -29,7 +29,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Isi
 * [Jaewoong](http://jaewoong.info/itpblog/?p=256)
 * Karen
-* John
+* [John](http://www.j-namuchoi.com/?cat=14)
 * Azure
 * Ziv
 * [Moon](http://moqn.net/blog/2014/02/09/supernova/ )
