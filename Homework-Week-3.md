@@ -28,6 +28,8 @@ As always, please create a web page to document your homework. Make sure it incl
 * John
 * Azure
 * Ziv
+* Pedro
+* Moon
 
 # Other Questions About Anything
 * I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______? 
