@@ -22,7 +22,7 @@ Finally, please add questions related to your assignment next to your name as we
 * David
 * Dexter
 * Dimelsa
-* [Erin] (http://stu.itp.nyu.edu/~eef206/blog/nature-of-code-week-2-playing-with-friction/)
+* [Erin] (http://bit.ly/1nnAwpa)
 * [Hellyn] (http://hellyn.com/NOC/week2/web-export/index.html)
 * Haylee
 * Ilwon
