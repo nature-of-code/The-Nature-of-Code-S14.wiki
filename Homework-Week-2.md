@@ -23,7 +23,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Dexter
 * Dimelsa
 * Erin
-* [Hellyn] (http://www.hellyn.com/?page_id=295&preview=true&preview_id=295&preview_nonce=3714f50d47)
+* [Hellyn] (http://hellyn.com/NOC/week2/web-export/index.html)
 * Haylee
 * Ilwon
 * Isi
