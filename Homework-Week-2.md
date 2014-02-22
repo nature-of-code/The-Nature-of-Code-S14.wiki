@@ -28,7 +28,7 @@ Finally, please add questions related to your assignment next to your name as we
 * Ilwon
 * Isi
 * [Jaewoong](http://jaewoong.info/itpblog/?p=256)
-* Karen
+* [Karen](http://itp.karenbeta.com/?p=235)
 * [John](http://www.j-namuchoi.com/?cat=14)
 * Azure
 * Ziv
