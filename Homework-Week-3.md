@@ -18,7 +18,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * David
 * Dexter
 * Dimelsa
-* Erin
+* [Erin](http://stu.itp.nyu.edu/~eef206/blog/nature-of-code-week-3-oscillation/)
 * Hellyn
 * Haylee
 * Ilwon
