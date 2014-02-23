@@ -18,7 +18,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * David
 * Dexter
 * Dimelsa
-* [Erin](http://bit.ly/nocwk3hmwk)
+* [Erin](http://bit.ly/1hICfbj)
 * Hellyn
 * Haylee
 * Ilwon
