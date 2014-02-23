@@ -6,6 +6,7 @@
 
 ### Oscillation
 * [Mimi Yin and Guang Zhu 'Beluga'](https://vimeo.com/47124314)
+* [Memo Akten's Simple Harmonic Motion](http://www.memo.tv/simple-harmonic-motion/)
 
 ### Particle Systems
 * [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4)
