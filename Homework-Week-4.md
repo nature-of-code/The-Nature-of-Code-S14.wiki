@@ -6,7 +6,6 @@ Try one of the following or design your own.
 * Create a particle system in which each particle responds to every other particle.  (Note we'll be doing this in detail in Week 6.
 * Create a particle system with different “kinds” of particles in the same system. Try varying more than just the look of the particles. How do you deal with different behaviors using inheritance?
 * Use an array of images and assign each Particle object a different image. Even though single images are drawn by multiple particles, make sure you don’t call loadImage() any more than you need to, i.e. once for each image file.
-* As always, please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.
 
 As always, please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 9am on Monday morning, March 3rd.  I will go through them and select ~5 assignments to look at in class.  Finally, please add questions related to your assignment next to your name as well as any other general/longer ones below?  I'll be using your questions to craft the material I present in class.
 
