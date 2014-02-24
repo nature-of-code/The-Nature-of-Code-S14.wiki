@@ -15,7 +15,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * Allison
 * [Daniel](http://www.danmelancon.com/itp/uncategorized/solar-system-simulation/)
 * Danqing
-* [David](http://www.davidptracy.com/NatureOfCode/03)Processing: I failed to attach the tentacle object to another object to make it move around the screen. JS: For some reason the tentacles won't initialize separately. 
+* [David](http://www.davidptracy.com/NatureOfCode/03) - Processing: I failed to attach the tentacle object to another object to make it move around the screen. JS: For some reason the tentacles won't initialize separately. 
 * [Dexter](http://sp2014itp.tumblr.com)
 * Dimelsa
 * [Erin](http://bit.ly/1hICfbj)
