@@ -23,7 +23,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * Haylee
 * Ilwon
 * Isi
-* [Jaewoong](http://jaewoong.info/noc/crawlingslime) ([blogpost](http://jaewoong.info/itpblog/?p=300))
+* [Jaewoong](http://pvector.com/itpblog/?p=300)
 * Karen
 * John
 * Azure
