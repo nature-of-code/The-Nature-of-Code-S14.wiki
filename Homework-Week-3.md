@@ -16,7 +16,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * [Daniel](http://www.danmelancon.com/itp/uncategorized/solar-system-simulation/)
 * Danqing
 * David
-* Dexter
+* [Dexter](http://sp2014itp.tumblr.com)
 * Dimelsa
 * [Erin](http://bit.ly/1hICfbj)
 * Hellyn
