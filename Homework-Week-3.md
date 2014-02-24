@@ -19,7 +19,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * [Dexter](http://sp2014itp.tumblr.com)
 * Dimelsa
 * [Erin](http://bit.ly/1hICfbj)
-* [Hellyn] (http://hellyn.com/NOC/week3/web-export/index.html)
+* [Hellyn] (http://www.hellyn.com/?page_id=295)
 * Haylee
 * [Ilwon](http://itp.nyu.edu/~iy312/kwangde7/?p=1028)
 * Isi
