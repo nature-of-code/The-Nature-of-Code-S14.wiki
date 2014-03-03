@@ -10,7 +10,7 @@ As always, please create a web page to document your homework. Make sure it incl
 
 * [Name](http://link.com) - I didn't understand _______.  Could you please explain _______?  What does _______ mean?  How would I _______?
 * Allison
-* Daniel
+* [Daniel](https://github.com/dmelancon/OF-ParticleSystem)
 * Danqing
 * [David](http://www.davidptracy.com/blog/?p=375)
 * Dexter
