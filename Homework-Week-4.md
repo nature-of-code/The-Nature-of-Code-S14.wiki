@@ -16,7 +16,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * Dexter
 * Dimelsa
 * [Erin](http://stu.itp.nyu.edu/~eef206/blog/nature-of-code-week-4-particle-systems-homework/)
-* [Hellyn] Link to Dropbox Folder (https://www.dropbox.com/sh/bppzbaec89tbku7/K0wr1wEDza)
+* [Hellyn] (https://www.dropbox.com/sh/bppzbaec89tbku7/K0wr1wEDza) Link to Dropbox Folder 
 * Haylee
 * Ilwon
 * Isi
