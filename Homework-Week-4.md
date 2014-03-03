@@ -12,7 +12,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * Allison
 * Daniel
 * Danqing
-* David
+* [David](http://www.davidptracy.com/blog/?p=375)
 * Dexter
 * Dimelsa
 * [Erin](http://stu.itp.nyu.edu/~eef206/blog/nature-of-code-week-4-particle-systems-homework/)
