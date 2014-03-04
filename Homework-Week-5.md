@@ -1,4 +1,4 @@
-Pick a physics library (box2d, toxiclibs, liquidfun, jBullet) to experiment with.  For example, you can take a sketch you previously made in Processing and add physics to it using a library. You could also just take one of the examples and build off of that.   Think about the following questions: 
+Pick a physics library (box2d, toxiclibs, liquidfun, jBullet) to experiment with.  For example, you can take a sketch you previously made in Processing and add physics to it using a library. You could also just take one of the examples and riff off of it.   Think about the following questions: 
 * Did the process of using a physics library make your project easier to work with or more difficult?
 * Did you get new functionality or did you feel constrained?
 
