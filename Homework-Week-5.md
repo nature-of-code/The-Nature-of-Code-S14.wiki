@@ -1,7 +1,9 @@
 Pick a physics library (box2d, toxiclibs, liquidfun, jBullet) to experiment with.  Take a sketch you previously made in Processing and add physics to it using a library. You could also just take one of the examples and build off of that.   Think about the following questions: 
 * Did the process of using a physics library make your project easier to work with or more difficult?
 * Did you get new functionality or did you feel constrained?
+
 Some exercise ideas:
+
 * Box2D
    * Review how we learned to draw a wave pattern in [Chapter 3](http://natureofcode.com/book/chapter-3-oscillation/). Create a ChainShape object out of a sine wave, perlin noise, or some other algorithm.  [Sample Answer 1](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp5_physicslibraries/box2d/Exercise_5_3_NoiseChain), [Sample Answer 2](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp5_physicslibraries/box2d/Exercise_5_3_SineChain).
    * Use Box2D to add physics to a complex shape other than a rectangle or circle. Try to approximate a custom design: alien creature, water bottle, lollipop, etc.  You could use  the PolygonShape and/or attach multiple shapes to a single Body.
