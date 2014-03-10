@@ -20,7 +20,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * Allison
 * Daniel
 * Danqing
-* David
+* [David](https://www.dropbox.com/sh/69dfecj3hp6sxfv/PA8ATCBXBQ) I had some issues with inheritance for the custom shape and the blobby shape. I also tried to draw a custom boundary on mousePress which I could get to draw, but not to behave as a box2d shape - in the 'surface' tab
 * Dexter
 * Dimelsa
 * [Erin](https://www.dropbox.com/s/xdp158yxlgest5g/ErinF.zip)
