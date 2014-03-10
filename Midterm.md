@@ -38,6 +38,9 @@ Post a link to your project documentation below:
 * Ziv
 
 If you are still struggling for ideas, here are some links to midterm projects from previous years:
+* [Katie's Math Tank](http://itp.katieadee.com/?p=476)
+* [Melissa's star wars simulator](http://itp.nyu.edu/~mdm532/blog/2013/04/03/final-project-idea-for-nature-of-code/)
+* [Michelle's toxiclibs trees](http://www.ellecor.com/2013/04/03/toxiclibs-and-fractals/)
 * [Dollee's Mon Mon Monsters](http://itp.nyu.edu/~db2497/itp/?p=329)
 * [Mark's Plop Plop Fizz Fizz](http://www.markbreneman.com/blog/2012/03/06/plop-plop-fizz-fizz/)
 * [Natalie's Trees](http://itp.nyu.edu/~nbe206/blog/?p=673)
