@@ -23,7 +23,7 @@ As always, please create a web page to document your homework. Make sure it incl
 * David
 * Dexter
 * Dimelsa
-* Erin
+* [Erin](https://www.dropbox.com/s/xdp158yxlgest5g/ErinF.zip)
 * Hellyn
 * Haylee
 * Ilwon
