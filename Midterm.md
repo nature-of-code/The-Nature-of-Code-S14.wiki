@@ -26,7 +26,7 @@ Post a link to your project documentation below:
 * David
 * Dexter
 * Dimelsa
-* Erin
+* [Erin](http://bit.ly/NDz3zN)
 * Hellyn
 * Haylee
 * Ilwon
