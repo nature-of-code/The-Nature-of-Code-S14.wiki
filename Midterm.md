@@ -36,6 +36,8 @@ Post a link to your project documentation below:
 * John
 * Azure
 * Ziv
+* Pedro
+* Moon
 
 If you are still struggling for ideas, here are some links to midterm projects from previous years:
 * [Katie's Math Tank](http://itp.katieadee.com/?p=476)
