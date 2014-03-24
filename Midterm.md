@@ -21,7 +21,7 @@ Your midterm can be anything that **builds off of** or **is inspired by** the co
 Post a link to your project documentation below:
 
 * Allison
-* Daniel
+* [Daniel](http://www.itp.danmelancon.com/n-o-c/midterm-space-box2d-game-in-cinder/)
 * Danqing
 * David
 * [Dexter](http://sp2014itp.tumblr.com/post/80548225620/pomimagotchi-is-tamagotchi-for-vegans-watch)
