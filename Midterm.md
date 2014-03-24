@@ -20,24 +20,24 @@ Your midterm can be anything that **builds off of** or **is inspired by** the co
 
 Post a link to your project documentation below:
 
-* Allison
-* [Daniel](http://www.itp.danmelancon.com/n-o-c/midterm-space-box2d-game-in-cinder/)
-* Danqing
-* David
 * [Dexter](http://sp2014itp.tumblr.com/post/80548225620/pomimagotchi-is-tamagotchi-for-vegans-watch)
-* Dimelsa
-* [Erin](http://bit.ly/NDz3zN)
-* Hellyn
+* David
 * Haylee
-* Ilwon
 * Isi
-* Jaewoong
-* Karen
+* Hellyn
+* [Erin](http://bit.ly/NDz3zN)
 * [John](http://www.j-namuchoi.com/?p=465)
-* Azure
+* Allison
+* Dimelsa
 * Ziv
+* Danqing
 * [Pedro](http://onemorepixel.cc/posts/mid-term-nature-of-code)
+* Ilwon
+* [Daniel](http://www.itp.danmelancon.com/n-o-c/midterm-space-box2d-game-in-cinder/)
+* Azure
+* Jaewoong
 * Moon
+* Karen
 
 If you are still struggling for ideas, here are some links to midterm projects from previous years:
 * [Katie's Math Tank](http://itp.katieadee.com/?p=476)
