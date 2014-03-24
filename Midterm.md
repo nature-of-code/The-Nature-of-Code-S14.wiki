@@ -24,7 +24,7 @@ Post a link to your project documentation below:
 * Daniel
 * Danqing
 * David
-* Dexter
+* [Dexter](http://sp2014itp.tumblr.com/post/80548225620/pomimagotchi-is-tamagotchi-for-vegans-watch)
 * Dimelsa
 * [Erin](http://bit.ly/NDz3zN)
 * Hellyn
