@@ -33,7 +33,7 @@ Post a link to your project documentation below:
 * Isi
 * Jaewoong
 * Karen
-* John
+* [John](http://www.j-namuchoi.com/?p=465)
 * Azure
 * Ziv
 * Pedro
