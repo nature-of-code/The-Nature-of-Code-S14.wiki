@@ -36,7 +36,7 @@ Post a link to your project documentation below:
 * [John](http://www.j-namuchoi.com/?p=465)
 * Azure
 * Ziv
-* Pedro
+* [Pedro](http://onemorepixel.cc/posts/mid-term-nature-of-code)
 * Moon
 
 If you are still struggling for ideas, here are some links to midterm projects from previous years:
