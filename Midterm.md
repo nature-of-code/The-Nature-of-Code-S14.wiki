@@ -24,7 +24,7 @@ Post a link to your project documentation below:
 * David
 * Haylee
 * Isi
-* Hellyn
+* [Hellyn] (http://www.hellyn.com/?page_id=295)
 * [Erin](http://bit.ly/NDz3zN)
 * [John](http://www.j-namuchoi.com/?p=465)
 * Allison
