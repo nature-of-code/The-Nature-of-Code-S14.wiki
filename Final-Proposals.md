@@ -19,7 +19,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Daniel
 * Jaewoong
 
-### April 14th
+### April 10th
 * Ilwon
 * Isi
 * Danqing
