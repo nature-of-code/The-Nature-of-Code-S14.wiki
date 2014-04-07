@@ -29,3 +29,12 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Haylee
 * Karen
 * Pedro
+
+### Some final projects from last year to reference
+
+* [Maria Paula Light Forest](http://itp.nyu.edu/~msd403/blog/?p=968)
+* [Katie Adee Math Tank](http://itp.katieadee.com/?cat=12)
+* [Jorge and Vanessa Frog Game](King of the Frogs)
+* [Asli Four Seasons](http://asliaydin.net/noc/)
+* [Bill Mutone](http://itp.nyu.edu/~wdl225/work/?p=548)
+* [Gal GoGoAm](http://itp.nyu.edu/~gs1754/blog/2013/05/nature-of-code-final-project-final/)
