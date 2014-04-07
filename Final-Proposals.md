@@ -11,7 +11,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 ### April 7th
 * David
 * Hellyn
-* John
+* [John](http://www.j-namuchoi.com/itp/?p=484)
 * Dexter
 * Allison
 * Alejandra
@@ -29,4 +29,3 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Haylee
 * Karen
 * Pedro
-
