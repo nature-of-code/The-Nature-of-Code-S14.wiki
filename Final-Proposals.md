@@ -13,7 +13,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Hellyn
 * [John](http://www.j-namuchoi.com/itp/?p=484)
 * Dexter
-* Allison
+* [Allison](http://www.allisonye.com/itp/?p=302)
 * Alejandra
 * Azure
 * [Daniel](http://www.itp.danmelancon.com/n-o-c/nature-of-code-final-project-proposal)
