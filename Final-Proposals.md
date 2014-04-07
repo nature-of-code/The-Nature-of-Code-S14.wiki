@@ -16,7 +16,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Allison
 * Alejandra
 * Azure
-* [Daniel] -(http://www.itp.danmelancon.com/n-o-c/nature-of-code-final-project-proposal)
+* [Daniel](http://www.itp.danmelancon.com/n-o-c/nature-of-code-final-project-proposal)
 * Jaewoong
 
 ### April 10th
