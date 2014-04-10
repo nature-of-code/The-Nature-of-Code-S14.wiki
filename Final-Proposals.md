@@ -23,7 +23,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * [Ilwon](http://itp.nyu.edu/~iy312/kwangde7/?p=1037)
 * Isi
 * [Danqing](http://www.wangdanqing.com/?p=497)
-* Ziv
+* [Ziv](http://ziv.bz/?p=1544)
 * Moon
 * [Erin] (http://bit.ly/1gc3lSb)
 * [Haylee] (http://hayleejung.byethost13.com/?p=319)
