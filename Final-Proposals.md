@@ -20,7 +20,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * [Jaewoong](http://pvector.com/itpblog/?p=476)
 
 ### April 10th
-* Ilwon
+* [Ilwon](http://itp.nyu.edu/~iy312/kwangde7/?p=1037)
 * Isi
 * Danqing
 * Ziv
