@@ -26,7 +26,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Ziv
 * Moon
 * Erin
-* Haylee
+* [Haylee] (http://hayleejung.byethost13.com/?p=319)
 * Karen
 * Pedro
 
