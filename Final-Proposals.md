@@ -22,7 +22,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 ### April 10th
 * [Ilwon](http://itp.nyu.edu/~iy312/kwangde7/?p=1037)
 * Isi
-* Danqing
+* Danqing(http://www.wangdanqing.com/?p=497)
 * Ziv
 * Moon
 * [Erin] (http://bit.ly/1gc3lSb)
