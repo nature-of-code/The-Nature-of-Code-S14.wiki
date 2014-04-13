@@ -1,4 +1,4 @@
-## Help Session, 10:30am-12pm, Wed, April 16, Room TBA
+## Optional Help Session, Wed, April 16, 10:30am-12pm, Room TBA
 
 Please sign your name below to any category you are interested in if you plan to attend Wednesdays help session.
 
