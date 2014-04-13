@@ -11,3 +11,4 @@
 
 ### Other
 * [Related and Past Projects](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Nature-of-Code-Related-and-Past-Projects) 
+* [Help Session Signup](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Help)
