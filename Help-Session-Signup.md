@@ -1,4 +1,4 @@
-### Help Session, 10:30am-12pm, Wed, April 16, Room TBA
+## Help Session, 10:30am-12pm, Wed, April 16, Room TBA
 
 Please sign your name below to any category you are interested in if you plan to attend Wednesdays help session.
 
@@ -9,4 +9,4 @@ Please sign your name below to any category you are interested in if you plan to
 * name
 
 #### Something else I'm not thinking of?
-** name, question/topic
+* name, question/topic
