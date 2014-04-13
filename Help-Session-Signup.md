@@ -3,10 +3,10 @@
 Please sign your name below to any category you are interested in if you plan to attend Wednesdays help session.
 
 #### Talk-through of neural network examples
-* name
+* Danqing Wang
 
 #### Time to just work and ask individual questions
-* name
+* Danqing Wang
 
 #### Something else I'm not thinking of?
 * name, question/topic
