@@ -4,6 +4,26 @@ It's up to you to design your "user testing".  It can mean something different f
 
 If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
 
-* Group A
+### Group A Presenters: 11:15 - 12:15
+* David
+* Hellyn
+* John
+* Dexter
+* Allison
+* Azure
+* Jaewoong/Ilwon
 
-* Group B
+### Break 12:15-12:35
+
+### Group B Presenters 12:35 - 1:40
+* Daniel
+* Isi
+* Danqing
+* Ziv
+* Moon
+* Erin
+* Haylee
+* Pedro/Alejandra
+
+### Group C Presenters 1:45 - 1:55
+* We all test Dexter/Karen's project.
