@@ -9,7 +9,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Links to inspiration and source material
 
 ### April 7th
-* David
+* [David](http://davidptracy.com/files/NatureOfCode/09_ProjectProposal.pdf)
 * Hellyn
 * [John](http://www.j-namuchoi.com/itp/?p=484)
 * Dexter
