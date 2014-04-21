@@ -9,18 +9,15 @@ If you are not sure how to design your testing, e-mail me or come and see me and
 * Hellyn
 * John
 * Dexter
-* Allison
 * Azure
 * Jaewoong/Ilwon
 
 ### Break 12:15-12:35
 
 ### Group B Presenters 12:35 - 1:40
-* Daniel
 * Isi
 * Danqing
 * Ziv
-* Moon
 * Erin
 * Haylee
 * Pedro/Alejandra
