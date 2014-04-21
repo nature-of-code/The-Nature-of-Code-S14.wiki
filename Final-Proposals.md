@@ -15,7 +15,8 @@ Link below to your final project proposal.  It's up to you to best present your 
 * Dexter
 * [Allison](http://www.allisonye.com/itp/?p=302)
 * Alejandra
-* Azure
+* [Azure](https://docs.google.com/a/nyu.edu/presentation/d/1EQ0Ui8cIN4GFwxMaSJsk314wVm2Qte7SKETk3zkXTx8/edit#slide=id.p)
+* [Jaewoong](http://pvector.com/itpblog/?p=476)
 * [Daniel](http://www.itp.danmelancon.com/n-o-c/nature-of-code-final-project-proposal)
 * [Jaewoong](http://pvector.com/itpblog/?p=476)
 
