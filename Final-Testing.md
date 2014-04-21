@@ -4,7 +4,7 @@ It's up to you to design your "user testing".  It can mean something different f
 
 If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
 
-### Group A Presenters: 11:15 - 12:15
+### Group A Presenters: 11:10 - 12:10
 * David
 * Hellyn
 * John
@@ -12,9 +12,9 @@ If you are not sure how to design your testing, e-mail me or come and see me and
 * Azure
 * Jaewoong/Ilwon
 
-### Break 12:15-12:35
+### Break 12:10-12:30
 
-### Group B Presenters 12:35 - 1:40
+### Group B Presenters 12:30 - 1:30
 * Isi
 * Danqing
 * Ziv
@@ -22,5 +22,7 @@ If you are not sure how to design your testing, e-mail me or come and see me and
 * Haylee
 * Pedro/Alejandra
 
-### Group C Presenters 1:45 - 1:55
+### Group C Presenters 1:30 - 1:45
 * We all test Dexter/Karen's project.
+
+### 1:45: Course Evals
