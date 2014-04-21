@@ -14,7 +14,6 @@ If you are not sure how to design your testing, e-mail me or come and see me and
 ### Break 12:10-12:30
 
 ### Group B Presenters 12:30 - 1:30
-* Isi
 * Ziv
 * Erin
 * Haylee
