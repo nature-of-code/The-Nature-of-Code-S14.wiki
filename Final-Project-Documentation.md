@@ -1,0 +1,26 @@
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below.  It's up to you to figure out how to best document your project, but I suggest you include the following:
+    * Title
+    * Brief written description
+    * Visual Documentation: images, video, etc.
+    * References: links to related projects, code samples, etc.
+    * Source code (please cite your sources in the code comments)
+* In class presentations will be approximately 5 minutes each with a few minutes for feedback questions.  If you would like to present your project outside of the classroom, please indicate next to your name.  We'll follow the order below so feel free to move your name around.
+
+* Erin
+* Hellyn
+* Pedro/Alejandra
+* John
+* Azure
+* David
+* Jaewoong/Ilwon
+* Ziv
+
+* BREAK
+
+* Haylee
+* Dexter/Karen
+* Allison
+* Dan
+* Danqinq
+* Moon
+* Isi
