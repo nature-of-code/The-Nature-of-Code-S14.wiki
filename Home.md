@@ -7,7 +7,7 @@
 * [Midterm](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Midterm)
 * [Final Project Proposals](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Final-Proposals)
 * [Final Project User Testing](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Final-Testing)
-* [Final Project](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Final)
+* [Final Project](https://github.com/shiffman/The-Nature-of-Code-S14/wiki/Final-Project-Documentation)
 
 
 ### Other
