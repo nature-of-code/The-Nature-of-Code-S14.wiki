@@ -19,7 +19,7 @@
 * Jaewoong/Ilwon [Source Code](https://github.com/jaewoongh/WalkingToTheMoon)
 * Ziv
 * Haylee
-* Dexter/Karen
+* Dexter/Karen [**Piñata Rush**](http://play.pinatarush.com)
 * Allison [blog] (http://www.allisonye.com/itp/?p=311)
 * Danqinq
 * Moon
