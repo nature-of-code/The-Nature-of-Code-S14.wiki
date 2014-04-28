@@ -19,7 +19,7 @@
 * Haylee
 * Dexter/Karen
 * Allison
-* Dan
+* Dan [Project Link] (http://www.itp.danmelancon.com/n-o-c/nature-of-code-final/)
 * Danqinq
 * Moon
 * Isi
