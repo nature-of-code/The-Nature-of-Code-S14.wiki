@@ -9,7 +9,7 @@
 ### Links
 * Name, [Project Link](http://blah.com)
 * Erin
-* Hellyn
+* Hellyn [Project Link](http://www.hellyn.com/page_id=295&preview=true&preview_id=295&preview_nonce=fa2b7c41c3)
 * Pedro/Alejandra
 * John
 * Isi
