@@ -19,8 +19,7 @@
 * Ziv
 * Haylee
 * Dexter/Karen
-* Allison
+* Allison [blog] (http://www.allisonye.com/itp/?p=311)
 * Dan [Project Link] (http://www.itp.danmelancon.com/n-o-c/nature-of-code-final/)
 * Danqinq
 * Moon
-
