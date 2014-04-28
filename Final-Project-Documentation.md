@@ -14,7 +14,7 @@
 * Pedro/Alejandra
 * John
 * Isi
-* Azure
+* Azure [Project Link] (https://docs.google.com/a/nyu.edu/presentation/d/1EQ0Ui8cIN4GFwxMaSJsk314wVm2Qte7SKETk3zkXTx8/edit#slide=id.g33066c72b_152)
 * David
 * Jaewoong/Ilwon [Source Code](https://github.com/jaewoongh/WalkingToTheMoon)
 * Ziv
