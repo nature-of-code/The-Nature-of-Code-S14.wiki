@@ -8,6 +8,7 @@
 
 ### Links
 * Name, [Project Link](http://blah.com)
+* Dan [Project Link] (http://www.itp.danmelancon.com/n-o-c/nature-of-code-final/)
 * Erin
 * Hellyn [Project Link] (http://www.hellyn.com/?page_id=295)
 * Pedro/Alejandra
@@ -20,6 +21,5 @@
 * Haylee
 * Dexter/Karen
 * Allison [blog] (http://www.allisonye.com/itp/?p=311)
-* Dan [Project Link] (http://www.itp.danmelancon.com/n-o-c/nature-of-code-final/)
 * Danqinq
 * Moon
