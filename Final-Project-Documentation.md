@@ -9,7 +9,7 @@
 ### Links
 * Name, [Project Link](http://blah.com)
 * Dan [Project Link] (http://www.itp.danmelancon.com/n-o-c/nature-of-code-final/)
-* Erin [Project Link] (http://stu.itp.nyu.edu/~eef206/blog/nocfinalnotfinal/)
+* Erin [Project Link] (http://stu.itp.nyu.edu/~eef206/blog/eat-all-the-things-a-game-nature-of-code/)
 * Hellyn [Project Link] (http://www.hellyn.com/?page_id=295)
 * Pedro/Alejandra
 * John
