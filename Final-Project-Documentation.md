@@ -12,7 +12,7 @@
 * Erin [Project Link] (http://stu.itp.nyu.edu/~eef206/blog/eat-all-the-things-a-game-nature-of-code/)
 * Hellyn [Project Link] (http://www.hellyn.com/?page_id=295)
 * Pedro/Alejandra
-* John
+* John {Digital Garden) (http://www.j-namuchoi.com/itp/?p=516)
 * Isi
 * Azure [Project Link] (https://docs.google.com/a/nyu.edu/presentation/d/1EQ0Ui8cIN4GFwxMaSJsk314wVm2Qte7SKETk3zkXTx8/edit#slide=id.g33066c72b_152)
 * David
