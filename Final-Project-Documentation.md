@@ -21,5 +21,5 @@
 * Haylee
 * Dexter/Karen [**Piñata Rush**](http://play.pinatarush.com)
 * Allison [blog] (http://www.allisonye.com/itp/?p=311)
-* Danqinq[cut the rope](http://www.wangdanqing.com/?p=497)
+* Danqing [cut the rope](http://www.wangdanqing.com/?p=497)
 * Moon
