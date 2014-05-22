@@ -17,7 +17,7 @@
 * Azure [Project Link] (https://docs.google.com/a/nyu.edu/presentation/d/1EQ0Ui8cIN4GFwxMaSJsk314wVm2Qte7SKETk3zkXTx8/edit#slide=id.g33066c72b_152)
 * David [Form Finding Particles] (http://www.blog.davidptracy.com/?p=406)
 * Jaewoong/Ilwon [Source Code](https://github.com/jaewoongh/WalkingToTheMoon)
-* Ziv
+* Ziv [blog](http://ziv.bz/?p=1694) [code](https://github.com/zivschneider/faceplanets)
 * Haylee
 * Dexter/Karen [**Piñata Rush**](http://play.pinatarush.com)
 * Allison [blog] (http://www.allisonye.com/itp/?p=311)
