@@ -18,7 +18,7 @@
 * David [Form Finding Particles] (http://www.blog.davidptracy.com/?p=406)
 * Jaewoong/Ilwon [Source Code](https://github.com/jaewoongh/WalkingToTheMoon)
 * Ziv [blog](http://ziv.bz/?p=1694) [code](https://github.com/zivschneider/faceplanets)
-* Haylee [blog] (http://hayleejung.com/geneticflowers/) [javascript] (http://hayleejung.com/geneticflowers/)
+* Haylee [blog] (http://hayleejung.com/geneticflowers/) [javascript] (http://hayleejung.com/geneticflowers/) [code] (http://hayleejung.com/GeneticFlowersCode/)
 * Dexter/Karen [**Piñata Rush**](http://play.pinatarush.com)
 * Allison [blog] (http://www.allisonye.com/itp/?p=311)
 * Danqing [cut the rope](http://www.wangdanqing.com/?p=497)
