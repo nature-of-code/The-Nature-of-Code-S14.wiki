@@ -34,6 +34,7 @@
 * [Math Tank by Katie Adee NOC 2013](https://vimeo.com/84902450)
 * [Skittish Tree by Martin Bravo NOC 2011](http://www.bravomartin.cl/installations/skittish-tree/)
 * [Anything by Nervous System (Jessica Rosenkrantz and Jesse Louis-Rosenberg)](http://n-e-r-v-o-u-s.com/)
+* [A Simulation of Something by Sam Lavigne](http://lav.io/2013/12/a-simulation-of-something/)
 
 ### Genetic Algorithms
 * [Ann Chen & Danne Woo - Galapagos Evolutionary Type Design NOC 2012](http://www.typegalapagos.com/)
